@@ -1,4 +1,4 @@
-##ARTICLE PREMIER.
+##[[ARTICLE PREMIER.|article premier]]
 
 ##ARTICLE 2.
 
