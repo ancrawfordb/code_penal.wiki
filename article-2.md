@@ -1,0 +1,1 @@
+Toute tentative de crime qui aura été manifestée par des actes extérieurs, et suivie d'un commencement d'exécution, si elle n'a été suspendue ou n'a manqué son effet que par des circonstances fortuites ou indépendantes de la volonté de l'auteur, est considérée comme le crime même.
