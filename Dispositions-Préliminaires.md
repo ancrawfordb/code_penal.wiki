@@ -4,7 +4,7 @@
 
 ##[[ARTICLE 3.|article 3]]
 
-##[ARTICLE 4.|article]]
+##[[ARTICLE 4.|article]]
 
 ##ARTICLE 5.
 
