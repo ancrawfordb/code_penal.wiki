@@ -4,8 +4,7 @@
 
 ##[[ARTICLE 3.|article 3]]
 
-##[[ARTICLE 4.|article]]
+##[[ARTICLE 4.|article 4]]
 
-##ARTICLE 5.
+##[[ARTICLE 5.|article 5]]
 
-Les dispositions du présent Code ne s'appliquent pas aux contraventions, délits et crimes militaires.
