@@ -3,7 +3,7 @@
 publiée sous le titre :    
 CODE DES DÉLITS ET DES PEINES**
 
-#**[[DISPOSITIONS PRÉLIMINAIRES|Dispositions Preliminaires]]**
+#**[[DISPOSITIONS PRÉLIMINAIRES|Dispositions Préliminaires]]**
 
 #**LIVRE PREMIER**: DES PEINES EN MATIÈRE CRIMINELLE ET CORRECTIONNELLE, ET DE LEURS EFFETS.
 
