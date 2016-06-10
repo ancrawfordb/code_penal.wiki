@@ -4,9 +4,7 @@
 
 ##[[ARTICLE 3.|article 3]]
 
-##ARTICLE 4.
-
-Nulle contravention, nul délit, nul crime, ne peuvent être punis de peines qui n'étaient pas prononcées par la loi avant qu'ils fussent commis.
+##[ARTICLE 4.|article]]
 
 ##ARTICLE 5.
 
