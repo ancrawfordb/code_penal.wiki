@@ -2,11 +2,7 @@
 
 ##[[ARTICLE 2.|article 2]]
 
-Toute tentative de crime qui aura été manifestée par des actes extérieurs, et suivie d'un commencement d'exécution, si elle n'a été suspendue ou n'a manqué son effet que par des circonstances fortuites ou indépendantes de la volonté de l'auteur, est considérée comme le crime même.
-
-##ARTICLE 3.
-
-Les tentatives de délits ne sont considérées comme délits, que dans les cas déterminés par une disposition spéciale de la loi.
+##[[ARTICLE 3.|article 3]]
 
 ##ARTICLE 4.
 
