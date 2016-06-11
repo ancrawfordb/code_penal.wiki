@@ -1,7 +1,5 @@
 ### [[ ARTICLE 12.|livre 1;article 12]]
 
-Tout condamné à mort aura la tête tranchée.
-
 ### [[ ARTICLE 13.|livre 1;article 13]]
 
 Le coupable condamné à mort pour parricide, sera conduit sur le lieu de l'exécution, en chemise, nu-pieds, et la tête couverte d'un voile noir.
