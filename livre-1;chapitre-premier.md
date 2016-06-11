@@ -4,8 +4,6 @@
 
 ### [[ ARTICLE 14.|livre 1;article 14]]
 
-Les corps des suppliciés seront délivrés à leurs familles, si elles les réclament, à la charge par elles de les faire inhumer sans aucun appareil.
-
 ### [[ ARTICLE 15.|livre 1;article 15]]
 
 Les hommes condamnés aux travaux forcés seront employés aux travaux les plus pénibles; ils traîneront à leurs pieds un boulet, ou seront attachés deux à deux avec une chaîne, lorsque la nature du travail auquel ils seront employés le permettra..
