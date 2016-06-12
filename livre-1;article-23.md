@@ -1,0 +1,1 @@
+La durée de la peine des travaux forcés à temps, et de la peine de la réclusion, se comptera du jour de l'exposition.
