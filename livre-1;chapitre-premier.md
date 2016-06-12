@@ -12,10 +12,6 @@
 
 ### [[ ARTICLE 18.|livre 1;article 18]]
 
-Les condamnations aux travaux forcés à perpétuité et à la déportation, emporteront mort civile.
-
-Néanmoins le gouvernement pourra accorder au déporté, dans le lieu de la déportation, l'exercice des droits civils, ou de quelques-uns de ces droits.
-
 ### [[ ARTICLE 19.|livre 1;article 19]]
 
 La condamnation à la peine des travaux forcés à temps sera prononcée pour cinq ans au moins, et vingt ans au plus.
