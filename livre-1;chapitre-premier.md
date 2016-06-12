@@ -26,8 +26,6 @@
 
 ### [[ ARTICLE 25.|livre 1;article 25]]
 
-Aucune condamnation ne pourra être exécutée les jours de fêtes nationales ou religieuses, ni les dimanches.
-
 ### [[ ARTICLE 26.|livre 1;article 26]]
 
 L'exécution se fera sur l'une des places publiques du lieu qui sera indiqué par l'arrêt de condamnation.
