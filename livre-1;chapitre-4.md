@@ -1,4 +1,4 @@
-ARTICLE 56.
+### ARTICLE 56.
 
 Quiconque, ayant été condamné pour crime, aura commis un second crime emportant la dégradation civique, sera condamné à la peine du carcan ;
 
@@ -10,10 +10,10 @@ Si le second crime entraîne la peine des travaux forcés à temps ou la déport
 
 Si le second crime entraîne la peine des travaux forcés à perpétuité, il sera condamné à la peine de mort.
 
-ARTICLE 57.
+### ARTICLE 57.
 
 Quiconque, ayant été condamné pour un crime, aura commis un délit de nature à être puni correctionnellement, sera condamné au maximum de la peine portée par la loi, et cette peine pourra être élevée jusqu'au double.
 
-ARTICLE 58.
+### ARTICLE 58.
 
 Les coupables condamnés correctionnellement à un emprisonnement de plus d'une année, seront aussi, en cas de nouveau délit, condamnés au maximum de la peine portée par la loi, et cette peine pourra être élevée jusqu'au double : ils seront de plus mis sous la surveillance spéciale du gouvernement pendant au moins cinq années, et dix ans au plus.
