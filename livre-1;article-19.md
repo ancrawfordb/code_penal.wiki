@@ -1,0 +1,1 @@
+La condamnation à la peine des travaux forcés à temps sera prononcée pour cinq ans au moins, et vingt ans au plus.
