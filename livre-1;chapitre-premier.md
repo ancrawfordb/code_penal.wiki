@@ -28,8 +28,6 @@
 
 ### [[ ARTICLE 26.|livre 1;article 26]]
 
-L'exécution se fera sur l'une des places publiques du lieu qui sera indiqué par l'arrêt de condamnation.
-
 ### [[ ARTICLE 27.|livre 1;article 27]]
 
 Si une femme condamnée à mort se déclare et s'il est vérifié qu'elle est enceinte, elle ne subira la peine qu'après sa délivrance.
