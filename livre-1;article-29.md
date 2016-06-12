@@ -1,0 +1,1 @@
+Quiconque aura été condamné à la peine des travaux forcés à temps ou de la réclusion, sera de plus, pendant la durée de sa peine, en état d'interdiction légale ; il lui sera nommé un curateur pour gérer et administrer ses biens, dans les formes prescrites pour la nomination des curateurs aux interdits.
