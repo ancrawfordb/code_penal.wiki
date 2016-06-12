@@ -14,8 +14,6 @@
 
 ### [[ ARTICLE 19.|livre 1;article 19]]
 
-La condamnation à la peine des travaux forcés à temps sera prononcée pour cinq ans au moins, et vingt ans au plus.
-
 ### [[ ARTICLE 20.|livre 1;article 20]]
 
 Quiconque aura été condamné à la peine des travaux forcés à perpétuité, sera flétri, sur la place publique, par l'application d'une empreinte avec un fer brûlant sur l'épaule droite.
