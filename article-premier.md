@@ -1,5 +1,0 @@
-L'infraction que les lois punissent des peines de police est une contravention.
-
-L'infraction que les lois punissent de peines correctionnelles est un délit.
-
-L'infraction que les lois punissent d'une peine afflictive ou infamante est un crime.
