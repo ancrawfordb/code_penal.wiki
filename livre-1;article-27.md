@@ -1,0 +1,1 @@
+Si une femme condamnée à mort se déclare et s'il est vérifié qu'elle est enceinte, elle ne subira la peine qu'après sa délivrance.
