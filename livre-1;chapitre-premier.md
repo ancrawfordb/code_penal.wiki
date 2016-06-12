@@ -34,8 +34,6 @@
 
 ### [[ ARTICLE 29.|livre 1;article 29]]
 
-Quiconque aura été condamné à la peine des travaux forcés à temps ou de la réclusion, sera de plus, pendant la durée de sa peine, en état d'interdiction légale ; il lui sera nommé un curateur pour gérer et administrer ses biens, dans les formes prescrites pour la nomination des curateurs aux interdits.
-
 ### [[ ARTICLE 30.|livre 1;article 30]]
 
 Les biens du condamné lui seront remis après qu'il aura subi sa peine, et le curateur lui rendra compte de son administration.
