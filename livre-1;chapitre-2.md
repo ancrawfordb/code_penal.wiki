@@ -1,4 +1,4 @@
-ARTICLE 40.
+### ARTICLE 40.
 
 Quiconque aura été condamné à la peine d'emprisonnement, sera renfermé dans une maison de correction : il y sera employé à l'un des travaux établis dans cette maison, selon son choix.
 
@@ -8,11 +8,11 @@ La peine à un jour d'emprisonnement est de vingt-quatre heures ;
 
 Celle à un mois est de trente jours.
 
-ARTICLE 41.
+### ARTICLE 41.
 
 Les produits du travail de chaque détenu pour délit correctionnel, seront appliqués, partie aux dépenses communes de la maison, partie à lui procurer quelques adoucissements, s'il les mérite, partie à former pour lui, au temps de sa sortie, un fonds de réserve ; le tout ainsi qu'il sera ordonné par des règlements d'administration publique.
 
-ARTICLE 42.
+### ARTICLE 42.
 
 Les tribunaux, jugeant correctionnellement, pourront, dans certains cas, interdire en tout ou en partie, l'exercice des droits civiques, civils et de famille suivants :
 
@@ -32,6 +32,6 @@ Les tribunaux, jugeant correctionnellement, pourront, dans certains cas, interdi
 
 8° De témoignage en justice, autrement que pour y faire de simples déclarations.
 
-ARTICLE 43.
+### ARTICLE 43.
 
 Les tribunaux ne prononceront l'interdiction mentionnée dans l'article précédent, que lorsqu'elle aura été autorisée ou ordonnée par une disposition particulière de la loi.
