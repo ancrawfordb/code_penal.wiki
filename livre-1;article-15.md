@@ -1,1 +1,0 @@
-Les hommes condamnés aux travaux forcés seront employés aux travaux les plus pénibles; ils traîneront à leurs pieds un boulet, ou seront attachés deux à deux avec une chaîne, lorsque la nature du travail auquel ils seront employés le permettra..
