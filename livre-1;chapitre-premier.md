@@ -18,10 +18,6 @@
 
 ### [[ ARTICLE 21.|livre 1;article 21]]
 
-Tout individu de l'un ou de l'autre sexe, condamné à la peine de la réclusion, sera renfermé dans une maison de force, et employé à des travaux dont le produit pourra être en partie appliqué à son profit, ainsi qu'il sera réglé par le gouvernement.
-
-La durée de cette peine sera au moins de cinq années, et de dix ans au plus.
-
 ### [[ ARTICLE 22.|livre 1;article 22]]
 
 Quiconque aura été condamné à l'une des peines des travaux forcés à perpétuité, des travaux forcés à temps, ou de la réclusion, avant de subir sa peine, sera attaché au carcan sur la place publique : il y demeurera exposé aux regards du peuple durant une heure ; au-dessus de sa tète sera placé un écriteau portant, en caractères gros et lisibles, ses noms, sa profession, son domicile, sa peine et la cause de sa condamnation.
