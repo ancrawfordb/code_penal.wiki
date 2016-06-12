@@ -22,11 +22,7 @@
 
 ### [[ ARTICLE 23.|livre 1;article 23]]
 
-La durée de la peine des travaux forcés à temps, et de la peine de la réclusion, se comptera du jour de l'exposition.
-
 ### [[ ARTICLE 24.|livre 1;article 24]]
-
-La condamnation à la peine du carcan sera exécutée de la manière prescrite par l'article 22.
 
 ### [[ ARTICLE 25.|livre 1;article 25]]
 
