@@ -20,8 +20,6 @@
 
 ### [[ ARTICLE 22.|livre 1;article 22]]
 
-Quiconque aura été condamné à l'une des peines des travaux forcés à perpétuité, des travaux forcés à temps, ou de la réclusion, avant de subir sa peine, sera attaché au carcan sur la place publique : il y demeurera exposé aux regards du peuple durant une heure ; au-dessus de sa tète sera placé un écriteau portant, en caractères gros et lisibles, ses noms, sa profession, son domicile, sa peine et la cause de sa condamnation.
-
 ### [[ ARTICLE 23.|livre 1;article 23]]
 
 La durée de la peine des travaux forcés à temps, et de la peine de la réclusion, se comptera du jour de l'exposition.
