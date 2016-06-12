@@ -30,8 +30,6 @@
 
 ### [[ ARTICLE 27.|livre 1;article 27]]
 
-Si une femme condamnée à mort se déclare et s'il est vérifié qu'elle est enceinte, elle ne subira la peine qu'après sa délivrance.
-
 ### [[ ARTICLE 28.|livre 1;article 28]]
 
 Quiconque aura été condamné à la peine des travaux forcés à temps, du bannissement, de la réclusion ou du carcan, ne pourra jamais être juré, ni expert, ni être employé comme témoin dans les actes, ni déposer en justice autrement que pour y donner de simples renseignements.
