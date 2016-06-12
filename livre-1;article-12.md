@@ -1,1 +1,0 @@
-Tout condamné à mort aura la tête tranchée.
