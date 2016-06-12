@@ -8,8 +8,6 @@
 
 ### [[ ARTICLE 16.|livre 1;article 16]]
 
-Les femmes et les filles condamnées aux travaux forcés n'y seront employées que dans I'intérieur d'une maison de force.
-
 ### [[ ARTICLE 17.|livre 1;article 17]]
 
 La peine de la déportation consistera à être transporté et à demeurer à perpétuité dans un lieu déterminé par le gouvernement, hors du territoire continental de l'empire.
