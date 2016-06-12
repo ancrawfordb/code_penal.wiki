@@ -1,1 +1,0 @@
-Les femmes et les filles condamnées aux travaux forcés n'y seront employées que dans I'intérieur d'une maison de force.
