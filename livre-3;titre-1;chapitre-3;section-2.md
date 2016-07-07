@@ -20,15 +20,15 @@ Tout percepteur, tout commis à une perception, dépositaire ou comptable public
 
 La peine des travaux forcés à temps aura lieu également, quelle que soit la valeur des deniers ou des effets détournés ou soustraits, si cette valeur égale ou excède soit le tiers de la recette ou du dépôt, s'il s'agit de deniers ou effets une fois reçus ou déposés., soit le cautionnement, s'il s'agit d'une recette ou d'un dépôt attaché à une place sujette à cautionnement, soit enfin le tiers du produit commun de la recette pendant un mois, s'il s'agit d'une recette composée de rentrées successives et non sujette à cautionnement.
 
-ARTICLE 171.
+#####ARTICLE 171.
 
 Si les valeurs détournées ou soustraites sont au-dessous de trois mille francs, et en outre inférieures aux mesures exprimées en l'article précédent, la peine sera un emprisonnement de deux ans au moins et de cinq ans au plus, et le condamné sera de plus déclaré à jamais incapable d'exercer aucune fonction publique.
 
-ARTICLE 172.
+#####ARTICLE 172.
 
 Dans les cas exprimés aux trois articles précédents, il sera toujours prononcé contre le condamné une amende dont le maximum sera le quart des restitutions et indemnités, et le minimum le douzième.
 
-ARTICLE 173.
+#####ARTICLE 173.
 
 Tout juge, administrateur, fonctionnaire ou officier public qui aura détruit, supprimé, soustrait ou détourné les actes et titres dont il était dépositaire en cette qualité, ou qui lui auront été remis ou communiqués à raison de ses fonctions, sera puni des travaux forcés à temps.
 
