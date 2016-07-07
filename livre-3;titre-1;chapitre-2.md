@@ -1,7 +1,7 @@
-###[[SECTION Première - Des crimes et délits relatifs à l'exercice des droits civiques.|section première]]
+###[[SECTION Première - Des crimes et délits relatifs à l'exercice des droits civiques.|livre 3;titre 1;chapitre 2;section première]]
 
-###[[SECTION II. - Attentats à la liberté.|section 2]]
+###[[SECTION II. - Attentats à la liberté.|livre 3;titre 1;chapitre 2;section 2]]
 
-###[[SECTION III. - Coalitions des fonctionnaires.|section 3]]
+###[[SECTION III. - Coalitions des fonctionnaires.|livre 3;titre 1;chapitre 2;section 3]]
 
-###[[SECTION IV. - Empiétements des autorités administratives et judiciaires.|section 4]]
+###[[SECTION IV. - Empiétements des autorités administratives et judiciaires.|livre 3;titre 1;chapitre 2;section 4]]
