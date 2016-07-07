@@ -34,7 +34,7 @@ Les vagabonds ou gens sans aveu qui auront été légalement déclarés tels, se
 
 Les individus déclarés vagabonds par jugement, pourront, s'ils sont étrangers, être conduits, par les ordres du gouvernement, hors du territoire de l'Empire.
 
-ARTICLE 273.
+#####ARTICLE 273.
 
 Les vagabonds nés en France pourront, après un jugement même passé en force de chose jugée, être réclamés par délibération du conseil municipal de la commune où ils sont nés, ou cautionnés par un citoyen solvable.
 
