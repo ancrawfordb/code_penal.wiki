@@ -16,11 +16,11 @@ La préméditation consiste dans le dessein formé, avant l'action, d'attenter �
 
 Le guet-apens consiste à attendre plus ou moins de temps, dans un ou divers lieux, un individu, soit pour lui donner la mort, soit pour exercer sur lui des actes de violence.
 
-ARTICLE 299.
+#####ARTICLE 299.
 
 Est qualifié parricide le meurtre des pères ou mères légitimes, naturels ou adoptifs, ou de tout autre ascendant légitime.
 
-ARTICLE 300.
+#####ARTICLE 300.
 
 Est qualifié infanticide le meurtre d'un enfant nouveau-né.
 
