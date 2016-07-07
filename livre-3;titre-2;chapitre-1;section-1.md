@@ -44,11 +44,11 @@ En tout autre cas, le coupable de meurtre sera puni de la peine des travaux forc
 
 ####§ II. - MENACES.
 
-ARTICLE 305.
+#####ARTICLE 305.
 
 Quiconque aura menacé, par écrit anonyme ou signé, d'assassinat, d'empoisonnement, ou de tout autre attentat contre les personnes, qui serait punissable de la peine de mort, des travaux forcés à perpétuité, ou de la déportation, sera puni de la peine des travaux forcés à temps, dans le cas où la menace, aurait été faite avec ordre de déposer une somme d'argent dans un lieu indiqué ou de remplir toute autre condition.
 
-ARTICLE 306.
+#####ARTICLE 306.
 
 Si cette menace n'a été accompagnée d'aucun ordre ou condition, la peine sera d'un emprisonnement de deux ans au moins et de cinq ans au plus, et d'une amende de cent francs à six cents francs.
 
